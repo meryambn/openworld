@@ -10,7 +10,7 @@ An agent that revisits the same environment should not re-explore it from scratc
 - **OpenWorld-Grid**: a procedurally generated, partially observable, multi-room world that **persists across episodes** while objects relocate and doors open and close at **room-specific rates**. Rates are correlated with each room's appearance, and world histories are simulated exactly and independently of the agent, so every method faces the same history.
 - **A staleness-aware persistent world model**: a memory of *what* was seen and *when*, plus exact **per-room Bayesian inference over change rates**. Every memory becomes a calibrated probability of still being true.
 - **An amortised volatility prior**: an MLP that predicts a room's volatility from its appearance. It is trained by **empirical Bayes on the agent's own revisit evidence** and never sees ground-truth rates.
-- **A full empirical study**: 6 non-stationarity levels × 50 test worlds × 40 episodes, with paired bootstrap confidence intervals. 📄 The paper is in [`paper/`](paper/); CI builds it as a PDF artifact on every push.
+- **A full empirical study**: 6 non-stationarity levels × 50 test worlds × 40 episodes, with paired bootstrap confidence intervals. 📄 **Paper: [paper/openworld.pdf](paper/openworld.pdf)** (LaTeX source in [`paper/`](paper/), rebuilt by CI on every push).
 
 ## Key findings
 
